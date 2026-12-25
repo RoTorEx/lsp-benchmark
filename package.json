@@ -1,0 +1,20 @@
+{
+  "name": "lsp-nav",
+  "version": "0.1.0",
+  "description": "Symbol-name semantic navigation for coding agents, backed by a warm TypeScript language server",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": { "lsp-nav": "bin/lsp-nav" },
+  "engines": { "node": ">=22.18" },
+  "dependencies": {
+    "typescript": "7.1.2"
+  },
+  "optionalDependencies": {
+    "typescript-5": "npm:typescript@5.9.3",
+    "typescript-language-server": "6.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}

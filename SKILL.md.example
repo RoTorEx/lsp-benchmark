@@ -1,0 +1,17 @@
+---
+name: lsp-nav
+description: Find implementations and exact method references in TypeScript by symbol name.
+---
+
+Use `lsp-nav` in TypeScript repositories when text search would mix up different symbols:
+
+- Who implements this interface or extends this class: `lsp-nav impls PaymentProcessor`
+- Who uses a method whose name is common (`get`, `handle`, `validate`): `lsp-nav refs OrderValidator.validate`
+- A return type that is not written on the declaration line: `lsp-nav hover OrderValidator.validate`
+
+Use `rg` for everything else: unique names, strings, comments, config, SQL, routes, other languages,
+and code reached through string keys or dependency-injection tokens.
+
+Always write methods as `Class.method`. If the name is ambiguous, retry with a candidate from the list.
+Results are type-checked, so do not open each file to confirm them.
+If it exits with code 4, fall back to `rg`. Run `lsp-nav check <file>` only after an edit is finished.

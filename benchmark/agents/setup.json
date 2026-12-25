@@ -1,0 +1,168 @@
+[
+  {
+    "language": "TypeScript",
+    "repo": "vscode",
+    "machine": "a Mac with 16 GB of memory, in ordinary use",
+    "tools": [
+      {
+        "group": "B",
+        "preparation": "none",
+        "firstAnswer": "34 s on the first day, 7 s when the files were in the disk cache",
+        "memoryGb": {
+          "tool": 0.7,
+          "languageServer": 5.5
+        },
+        "failures": "none"
+      },
+      {
+        "group": "C",
+        "preparation": "an index of all 17,179 files; about 40 minutes over six attempts, the last of which continued from saved progress and took 3 minutes",
+        "firstAnswer": "48 s for the first search by name after the index was complete",
+        "memoryGb": {
+          "tool": 8.4,
+          "languageServer": 5.5
+        },
+        "failures": "the memory guard stopped the server once during a run, at critical memory pressure"
+      }
+    ],
+    "notes": [
+      "Memory is the physical footprint that `vmmap --summary` reports, which includes compressed memory. For Serena it was read every 45 seconds during the runs. For `lsp-nav` it was read afterwards, in one session with the questions that its three agents had asked. Both used the same TypeScript 7 language server with the same memory limit of 6 GB.",
+      "Without the complete index, Serena's search by name gave up after 240 s.",
+      "Of the five index attempts that gave no complete index, one was for the wrong language server, one ran beside other checks, and one was slow, probably because of a memory limit that was set too low; these three are mistakes of the setup, not of Serena. Two were stopped by the limits of this experiment, one for free disk and one for memory pressure.",
+      "Hono needed seconds and Backstage 45 s for Serena's index. Memory was not measured in this way there.",
+      "Known faults of Serena 2.1.0, according to its own issue tracker; both can have cost it something here. With the TypeScript 7 server, which only VS Code used, its reference lists leave out imports, re-exports and implementing members ([#2286](https://github.com/oraios/serena/issues/2286), repaired after this release). In monorepos such as Backstage, reference lists can stop at the border of a package ([#1939](https://github.com/oraios/serena/issues/1939)); this comes from TypeScript's own server."
+    ]
+  },
+  {
+    "language": "Swift",
+    "repo": "AeroSpace",
+    "notes": [
+      "Trial symbol `CmdEnv.defaultEnv`: 291 places in both tools.",
+      "A fault in `lsp-nav`, found by an agent of group B in aerospace-3: `refs` for the requirement `run` of the protocol `Command` also lists four calls to another function of the same name in an extension of the protocol, which takes other parameters. The agent noticed and left them out, so the answer is right. Serena keeps the two apart, but showed only 1 place for the requirement itself, where `lsp-nav` listed 53 including those through other types; its agent then asked for each of the 44 implementations. The fault is recorded and not repaired, because nothing in either tool may change between the first and the last Swift run.",
+      "The reviewer built the answers of aerospace-1 and aerospace-3 and ran tests of their own on them: all pass. In aerospace-3 the three groups made the same rename, line for line.",
+      "In the answer of one group on aerospace-3 the words \"search refs\" were left for the reviewer, a trace of a tool's name. The filter was repaired afterwards; no other package had such a trace. All three answers got full marks."
+    ]
+  },
+  {
+    "language": "TypeScript",
+    "repo": "Hono",
+    "notes": [
+      "In this first round each tool asked its own default TypeScript server: `lsp-nav` TypeScript 7 and Serena TypeScript 5.9 (on VS Code Serena used TypeScript 7).",
+      "On the trial symbol `Context.html` `lsp-nav` found 67 places and Serena 7. Every place that Serena missed is in a test file. Hono keeps its tests in a TypeScript project of their own. Tried again later: Serena's option for further folders (`ls_additional_workspace_folders`) changes nothing here, so nothing was repeated."
+    ]
+  },
+  {
+    "language": "TypeScript, round 2",
+    "repo": "Zigbee2MQTT",
+    "notes": [
+      "Both tools asked the same TypeScript 5.9.3 server. That is Serena's default and a documented choice in `lsp-nav`, but not its default.",
+      "Trial symbol `Zigbee.resolveEntity`: 48 places in the text and in `lsp-nav`, with either server. Serena found 24 without its option for further folders and 48 with it. The first four runs of group C had been made without the option and were replaced, whatever the repeats gave.",
+      "The repeats went to the reviewer under fresh letters, mixed with four answers of groups A and B that had been scored before. The reviewer did not recognise any, and all four got exactly the same points again."
+    ]
+  },
+  {
+    "language": "TypeScript, round 2",
+    "repo": "Ghostfolio",
+    "notes": [
+      "Trial symbol `DataService.fetchInfo`: 33 places in both tools. Serena found none of them before it was told the four parts of the project (`ls_additional_workspace_folders`); all runs had the option.",
+      "In the TypeScript 5.9.3 mode `lsp-nav` warns that it may miss implementations. For `DataProviderInterface` it found all 9 classes; its default server found 11, the other two being plain objects in tests."
+    ]
+  },
+  {
+    "language": "TypeScript, round 2",
+    "repo": "Actual",
+    "notes": [
+      "Trial symbol `prevMonth`, a function of the core package: 20 places in the text (local variables of the same name left out) and in both tools. Serena needed every part of the project named in its option for further folders, the end-to-end tests too, which are a TypeScript project of their own; without that part it found 18.",
+      "Yarn stops when it cannot open its settings file in the home folder, which is hidden from the agents. The shell of every group therefore had an empty home folder of its own. The proof before the first run found this."
+    ]
+  },
+  {
+    "language": "Python",
+    "repo": "Picard",
+    "notes": [
+      "Trial symbol `similarity2`: 12 places in the text (definition and comments left out) and in both tools.",
+      "`lsp-nav` answers from BasedPyright 1.40.3, a variant of Pyright, and Serena from Pyright 1.1.403, each tool's default. `lsp-nav` tells its server about the project's `.venv`; Serena has no documented setting for that.",
+      "In both runs of group A on picard-1 the permission rules, which are the same for all groups, refused one shell command with a helper script of the agent. It went on in another way, so each of these runs has about one call more.",
+      "In picard-3, a mechanical rename, several patches are equal byte for byte, also between groups A and C and between B and C. Each agent wrote its own script in its own folder, so the ticket simply has one natural solution.",
+      "One sentence in an answer to picard-3 named a language server. It was reworded for the reviewer without changing what it says about the code.",
+      "picard-3 was scored by a second reviewer, with the same key and rules. The first reviewer had seen in a list of processes which group was running which test file of this ticket, so somebody without that knowledge had to score it. All answers of a ticket are always scored by the same reviewer, and the first reviewer scored all other tickets."
+    ]
+  },
+  {
+    "language": "Python",
+    "repo": "Mealie",
+    "notes": [
+      "Trial symbol `pretty_size`: 14 places in the text (definition left out) and in both tools."
+    ]
+  },
+  {
+    "language": "Rust",
+    "repo": "bottom",
+    "notes": [
+      "Trial symbol `natural_str_cmp`: 21 places in the text (definition and one comment left out) and in both tools.",
+      "Both tools use the same rust-analyzer 1.100.1. Serena also lets it run `cargo check` in the background, its default; `lsp-nav` turns that off. Both can make an agent's own `cargo` command wait for a moment."
+    ]
+  },
+  {
+    "language": "Swift",
+    "repo": "container",
+    "notes": [
+      "The key of container-2 had one mistake, which all three answers showed. The reviewer, who does not know the groups, checked it and corrected the key for all answers alike."
+    ]
+  },
+  {
+    "language": "Rust, open issues",
+    "repo": "Lapce",
+    "only": "openlapce",
+    "notes": [
+      "The agents could build the project's tests of the app, but not run them: each of these tests opens a port on the machine itself, which the sandbox forbids. Allowing it would also have opened every other local server to the agents. It was the same in all three groups, and the tickets said so. The reviewer ran these tests afterwards, and scored a failing one more mildly, by a rule written down before any answer existed.",
+      "The reviewer's own test for openlapce-1 was corrected after the answers had been read. Two of its 13 checks called an internal function instead of sending the command that Lapce itself sends, so one answer failed a check without a fault of its own. The list of points did not change, and the corrected test ran on all three answers and on the original, which fails 9 of the 13."
+    ]
+  },
+  {
+    "language": "Rust, open issues",
+    "repo": "Goose",
+    "only": "opengoose",
+    "notes": [
+      "The project names Rust 1.99.0. All groups and both tools used 1.100.1, the version of all Rust projects here.",
+      "Only the command-line program was built, with the options that the ticket names. The language server, which is the same program in both tools, could not prepare the part that runs models on the machine itself, because CMake is missing. Both tools still found all 33 uses of the trial function, the same number as a text search.",
+      "After reading the answers of the first round, the reviewer worded one point of the key more clearly and added a check of their own, with telemetry switched on. It ran on the answers of both rounds and cost one answer of the first round 0.25 points; the reviewer's own solution has the same fault. The part of the change for Windows was not compiled by anybody."
+    ]
+  },
+  {
+    "language": "Open issues, tool prescribed",
+    "repo": "Goose",
+    "notes": [
+      "Times of opengoose-1-told cannot be compared with anything: its three runs shared the machine with the three of openactual-1-sonnet, and at 07:01 on 25 December memory was short (12 GB swapped out). Tokens and cost do not depend on that. Afterwards no two projects that compile much ran side by side."
+    ]
+  },
+  {
+    "language": "Open issues with Sonnet 5.6",
+    "repo": "Actual",
+    "notes": [
+      "Times of the first runs of openactual-1-sonnet cannot be compared with anything: its three runs shared the machine with the three of opengoose-1-told, and at 07:01 on 25 December memory was short (12 GB swapped out). Tokens and cost do not depend on that. Afterwards no two projects that compile much ran side by side."
+    ]
+  },
+  {
+    "language": "Open issues with Sonnet 5.6",
+    "repo": "bottom",
+    "notes": [
+      "The project does not accept documentation written by AI. In the first runs, two of the six answers wrote it without a word about that rule; the other four told the user to rewrite it, or left the pages to the user. No points were taken off."
+    ]
+  },
+  {
+    "language": "Open issues with Haiku 5.5",
+    "repo": "bottom",
+    "notes": [
+      "The project does not accept documentation written by AI. In the first runs, all three answers wrote some without a word about that rule. No points were taken off.",
+      "One answer of the second runs breaks a test of the project, a case that the key of openbottom-2 did not foresee. The reviewer added a rule for it after that run, without knowing the group: 0.25 points off. It was checked on every answer to this ticket and changes no other score."
+    ]
+  },
+  {
+    "language": "Open issues with Haiku 5.5",
+    "repo": "the price of Haiku 5.5",
+    "notes": [
+      "Haiku 5.5 costs five times as much for every request whose prompt is longer than 100,000 tokens. So a run becomes expensive when its conversation passes that line, and small differences in length turn into large ones in cost. Requests above the line: 201 of 396 in group A, 190 of 390 in group B, 132 of 376 in group C. With the lower price for all requests the runs would have cost $0.79, $0.79 and $0.68, and per ticket 0.98 and 0.84 times as much as group A. The costs of Opus 5.6 and Sonnet 5.6 follow one price for all lengths; that was checked on every run."
+    ]
+  }
+]
