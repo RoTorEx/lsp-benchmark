@@ -1,0 +1,255 @@
+{
+ "none": {
+  "B": {
+   "tickets": 10,
+   "ratio": 0.9491734480672278,
+   "low": 0.8076179505392654,
+   "high": 1.11554013121459,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 10,
+   "ratio": 1.2467224994034822,
+   "low": 1.030131839902115,
+   "high": 1.508852488887791,
+   "verdict": "hurts"
+  },
+  "D": {
+   "tickets": 10,
+   "ratio": 1.05544350410922,
+   "low": 0.9001536406088612,
+   "high": 1.2375231739471377,
+   "verdict": "no difference seen"
+  }
+ },
+ "z3-backstage": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9252501748400735,
+   "low": 0.7791220148554261,
+   "high": 1.098785388833407,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.2286542016385014,
+   "low": 0.9917438777274815,
+   "high": 1.522158272015831,
+   "verdict": "no difference seen"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0576514564422395,
+   "low": 0.8822726757200422,
+   "high": 1.267892154091086,
+   "verdict": "no difference seen"
+  }
+ },
+ "z3-vscode": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.987710084677954,
+   "low": 0.8477414740114002,
+   "high": 1.1507885850603221,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.2643580348958856,
+   "low": 1.0203129357927467,
+   "high": 1.5667754316608062,
+   "verdict": "hurts"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0796168804840403,
+   "low": 0.9092585949289824,
+   "high": 1.281893418579263,
+   "verdict": "no difference seen"
+  }
+ },
+ "z5-ghostfolio": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9633367910402548,
+   "low": 0.8045980121498199,
+   "high": 1.1533930720163579,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.2759503254857631,
+   "low": 1.0351711724918218,
+   "high": 1.5727343229509096,
+   "verdict": "hurts"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0643081663850873,
+   "low": 0.8888972219666782,
+   "high": 1.2743339106491771,
+   "verdict": "no difference seen"
+  }
+ },
+ "z4-bottom": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9866169297138484,
+   "low": 0.8452137787878224,
+   "high": 1.1516766413747033,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.265772998590541,
+   "low": 1.0219727369344338,
+   "high": 1.5677338798360527,
+   "verdict": "hurts"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0721162802743383,
+   "low": 0.8983531893037869,
+   "high": 1.279489327933572,
+   "verdict": "no difference seen"
+  }
+ },
+ "z5-lapce": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9457746167299105,
+   "low": 0.7869555118470397,
+   "high": 1.1366457343327825,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.2776831384560456,
+   "low": 1.0376467036351855,
+   "high": 1.5732466518477313,
+   "verdict": "hurts"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0505395884505975,
+   "low": 0.8766186417215964,
+   "high": 1.2589664129598233,
+   "verdict": "no difference seen"
+  }
+ },
+ "z6-bottom": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9443797557258031,
+   "low": 0.7859763975097488,
+   "high": 1.1347072581955817,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.3016914502371042,
+   "low": 1.0797976380083059,
+   "high": 1.569183495109055,
+   "verdict": "hurts"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0924527248286364,
+   "low": 0.932668955374159,
+   "high": 1.2796104653303644,
+   "verdict": "no difference seen"
+  }
+ },
+ "z1-aerospace": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9375192311426402,
+   "low": 0.7820737467600766,
+   "high": 1.1238611606686855,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.197930717180307,
+   "low": 0.9890616384363162,
+   "high": 1.4509085656510623,
+   "verdict": "no difference seen"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0187013980455364,
+   "low": 0.8709479695316983,
+   "high": 1.1915207046615213,
+   "verdict": "no difference seen"
+  }
+ },
+ "z1-picard": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9434522164792953,
+   "low": 0.7853596962891826,
+   "high": 1.1333686831466134,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.19182984699079,
+   "low": 0.9916088417547186,
+   "high": 1.4324785382757308,
+   "verdict": "no difference seen"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0528866851715308,
+   "low": 0.87832239814157,
+   "high": 1.2621451691965302,
+   "verdict": "no difference seen"
+  }
+ },
+ "z2-picard": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9133674544924554,
+   "low": 0.7821555815399932,
+   "high": 1.0665910039067734,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.2159458268068566,
+   "low": 0.9878719625098787,
+   "high": 1.4966759963229799,
+   "verdict": "no difference seen"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0074855996117331,
+   "low": 0.8792799958206577,
+   "high": 1.1543845399071755,
+   "verdict": "no difference seen"
+  }
+ },
+ "z6-mealie": {
+  "B": {
+   "tickets": 9,
+   "ratio": 0.9470229094603397,
+   "low": 0.78788420512214,
+   "high": 1.1383048234907744,
+   "verdict": "no difference seen"
+  },
+  "C": {
+   "tickets": 9,
+   "ratio": 1.2523255295381113,
+   "low": 1.0078490424551738,
+   "high": 1.5561052954045593,
+   "verdict": "hurts"
+  },
+  "D": {
+   "tickets": 9,
+   "ratio": 1.0615633863378267,
+   "low": 0.8860084880744656,
+   "high": 1.2719029652437381,
+   "verdict": "no difference seen"
+  }
+ }
+}

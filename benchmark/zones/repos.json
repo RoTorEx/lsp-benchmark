@@ -1,0 +1,17 @@
+[
+  {"name": "vscode", "url": "https://github.com/microsoft/vscode", "commit": "5333c1dd678257d8b3d71cbd683e0923ad2d3d0d", "language": "TypeScript", "size": "huge", "licence": "MIT"},
+  {"name": "backstage", "url": "https://github.com/backstage/backstage", "commit": "d88d71856680ba082b0aefe427dbf3ba3d7a5b90", "language": "TypeScript", "size": "large", "licence": "Apache-2.0"},
+  {"name": "actual", "url": "https://github.com/actualbudget/actual", "commit": "8799330ae51171ea36134f9664ff4be3cb0c5a9d", "language": "TypeScript", "size": "medium", "licence": "MIT"},
+  {"name": "ghostfolio", "url": "https://github.com/ghostfolio/ghostfolio", "commit": "16ce4a8da9d35925cd098c45c3bd2f9952853aa1", "language": "TypeScript", "size": "medium", "licence": "AGPL-3.0"},
+  {"name": "homeassistant", "url": "https://github.com/home-assistant/core", "commit": "66edf26ea6d7182a6d17b3cf84b4ac7e4652d957", "language": "Python", "size": "huge", "licence": "Apache-2.0"},
+  {"name": "picard", "url": "https://github.com/metabrainz/picard", "commit": "d99d4d6a08103d37c92aeba9df50b8ab360b2dec", "language": "Python", "size": "medium", "licence": "GPL-2.0"},
+  {"name": "mealie", "url": "https://github.com/mealie-recipes/mealie", "commit": "653f6a977d8df2b75519ea2ecd2ec796dd13dea9", "language": "Python", "size": "medium", "licence": "AGPL-3.0"},
+  {"name": "goose", "url": "https://github.com/aaif-goose/goose", "commit": "6eda1170d2603a010c5a26d34bcd4a91ad6c1839", "language": "Rust", "size": "large", "licence": "Apache-2.0"},
+  {"name": "lapce", "url": "https://github.com/lapce/lapce", "commit": "2a1c437ce2b79f0250fd6b2212e41005918cbffd", "language": "Rust", "size": "medium", "licence": "Apache-2.0"},
+  {"name": "bottom", "url": "https://github.com/ClementTsang/bottom", "commit": "dc3e6b60920e1745d2ec6ffb1bf0c1d0df333028", "language": "Rust", "size": "small", "licence": "MIT"},
+  {"name": "codexbar", "url": "https://github.com/steipete/CodexBar", "commit": "08e2bd6e069284612e63c1e3187b001d3258e65a", "language": "Swift", "size": "large", "licence": "MIT"},
+  {"name": "swift-build", "url": "https://github.com/swiftlang/swift-build", "commit": "d423c902c7805d1f4d1484715a9953a6a4ef6243", "language": "Swift", "size": "large", "licence": "Apache-2.0"},
+  {"name": "swift-nio", "url": "https://github.com/apple/swift-nio", "commit": "2f58d8ef84438d6517fc78bcea2f8527e3c72936", "language": "Swift", "size": "medium", "licence": "Apache-2.0"},
+  {"name": "xcodegen", "url": "https://github.com/yonaskolb/XcodeGen", "commit": "059a2cec09bf51f8e9d8c15f9ca6088b5e13cf2c", "language": "Swift", "size": "small", "licence": "MIT"},
+  {"name": "aerospace", "url": "https://github.com/nikitabobko/AeroSpace", "commit": "0ee7708587b74f622b64d68f51965164b324b913", "language": "Swift", "size": "small", "licence": "MIT"}
+]

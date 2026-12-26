@@ -1,0 +1,65 @@
+language,repository,size,ticket,task,zone,level,model,group,tool,cost_usd,cost_to_no_tool,fully_correct,used_its_tool
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,sonnet,A,no extra tool,0.1809,,yes,
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,sonnet,B,lsp-nav,0.2161,1.194,yes,yes
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,sonnet,C,Serena,0.2572,1.422,yes,yes
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,sonnet,D,LSP tool of Claude Code,0.1874,1.036,yes,no
+TypeScript,vscode,huge,z3-vscode,What stops compiling if every accessible view has to name its topic?,relations,medium,sonnet,A,no extra tool,0.2363,,yes,
+TypeScript,vscode,huge,z3-vscode,What stops compiling if every accessible view has to name its topic?,relations,medium,sonnet,B,lsp-nav,0.1568,0.663,yes,yes
+TypeScript,vscode,huge,z3-vscode,What stops compiling if every accessible view has to name its topic?,relations,medium,sonnet,C,Serena,0.2597,1.099,yes,yes
+TypeScript,vscode,huge,z3-vscode,What stops compiling if every accessible view has to name its topic?,relations,medium,sonnet,D,LSP tool of Claude Code,0.2035,0.861,yes,yes
+TypeScript,ghostfolio,medium,z5-ghostfolio,"The AI prompt has an empty section without holdings, and shows ""-0.000%""",cause of a bug,easy,sonnet,A,no extra tool,0.3146,,yes,
+TypeScript,ghostfolio,medium,z5-ghostfolio,"The AI prompt has an empty section without holdings, and shows ""-0.000%""",cause of a bug,easy,sonnet,B,lsp-nav,0.2614,0.831,yes,yes
+TypeScript,ghostfolio,medium,z5-ghostfolio,"The AI prompt has an empty section without holdings, and shows ""-0.000%""",cause of a bug,easy,sonnet,C,Serena,0.3184,1.012,yes,yes
+TypeScript,ghostfolio,medium,z5-ghostfolio,"The AI prompt has an empty section without holdings, and shows ""-0.000%""",cause of a bug,easy,sonnet,D,LSP tool of Claude Code,0.308,0.979,yes,yes
+Rust,bottom,small,z4-bottom,Rename the method should_keep of Filter to passes_filter,wide change,easy,sonnet,A,no extra tool,0.1161,,yes,
+Rust,bottom,small,z4-bottom,Rename the method should_keep of Filter to passes_filter,wide change,easy,sonnet,B,lsp-nav,0.0778,0.67,yes,yes
+Rust,bottom,small,z4-bottom,Rename the method should_keep of Filter to passes_filter,wide change,easy,sonnet,C,Serena,0.1262,1.088,yes,yes
+Rust,bottom,small,z4-bottom,Rename the method should_keep of Filter to passes_filter,wide change,easy,sonnet,D,LSP tool of Claude Code,0.1064,0.917,yes,yes
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,sonnet,A,no extra tool,2.0106,,no,
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,sonnet,B,lsp-nav,1.971,0.98,yes,yes
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,sonnet,C,Serena,2.0101,1.0,no,yes
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,sonnet,D,LSP tool of Claude Code,2.2129,1.101,yes,no
+Rust,bottom,small,z6-bottom,"What breaks if ""nightly"" is called ""dev""?",blind spots,hard,sonnet,A,no extra tool,0.309,,yes,
+Rust,bottom,small,z6-bottom,"What breaks if ""nightly"" is called ""dev""?",blind spots,hard,sonnet,B,lsp-nav,0.307,0.993,yes,no
+Rust,bottom,small,z6-bottom,"What breaks if ""nightly"" is called ""dev""?",blind spots,hard,sonnet,C,Serena,0.2613,0.846,yes,no
+Rust,bottom,small,z6-bottom,"What breaks if ""nightly"" is called ""dev""?",blind spots,hard,sonnet,D,LSP tool of Claude Code,0.2392,0.774,yes,no
+Swift,aerospace,small,z1-aerospace,Where do we use matches?,rare name,easy,sonnet,A,no extra tool,0.0656,,yes,
+Swift,aerospace,small,z1-aerospace,Where do we use matches?,rare name,easy,sonnet,B,lsp-nav,0.0696,1.061,yes,yes
+Swift,aerospace,small,z1-aerospace,Where do we use matches?,rare name,easy,sonnet,C,Serena,0.1172,1.786,yes,yes
+Swift,aerospace,small,z1-aerospace,Where do we use matches?,rare name,easy,sonnet,D,LSP tool of Claude Code,0.0953,1.452,yes,yes
+Python,picard,medium,z1-picard,Where do we use d_uuid?,rare name,easy,sonnet,A,no extra tool,0.0742,,yes,
+Python,picard,medium,z1-picard,Where do we use d_uuid?,rare name,easy,sonnet,B,lsp-nav,0.0744,1.002,yes,yes
+Python,picard,medium,z1-picard,Where do we use d_uuid?,rare name,easy,sonnet,C,Serena,0.1388,1.87,yes,yes
+Python,picard,medium,z1-picard,Where do we use d_uuid?,rare name,easy,sonnet,D,LSP tool of Claude Code,0.0801,1.079,yes,yes
+Python,picard,medium,z2-picard,Where do we use specs?,common name,easy,sonnet,A,no extra tool,0.0641,,yes,
+Python,picard,medium,z2-picard,Where do we use specs?,common name,easy,sonnet,B,lsp-nav,0.0859,1.342,yes,yes
+Python,picard,medium,z2-picard,Where do we use specs?,common name,easy,sonnet,C,Serena,0.1,1.561,yes,yes
+Python,picard,medium,z2-picard,Where do we use specs?,common name,easy,sonnet,D,LSP tool of Claude Code,0.1027,1.604,yes,yes
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,sonnet,A,no extra tool,0.1436,,yes,
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,sonnet,B,lsp-nav,0.1391,0.969,no,no
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,sonnet,C,Serena,0.1719,1.197,yes,yes
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,sonnet,D,LSP tool of Claude Code,0.1438,1.002,yes,no
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,haiku,A,no extra tool,0.0123,,yes,
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,haiku,B,lsp-nav,0.0131,1.066,yes,yes
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,haiku,C,Serena,0.0234,1.901,yes,yes
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,haiku,D,LSP tool of Claude Code,0.0141,1.145,yes,no
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,haiku,A,no extra tool,0.6481,,no,
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,haiku,B,lsp-nav,1.0992,1.696,no,no
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,haiku,C,Serena,1.3425,2.071,no,no
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,haiku,D,LSP tool of Claude Code,0.5291,0.816,no,no
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,haiku,A,no extra tool,0.0145,,yes,
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,haiku,B,lsp-nav,0.012,0.829,yes,no
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,haiku,C,Serena,0.0136,0.937,yes,no
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,haiku,D,LSP tool of Claude Code,0.0126,0.869,yes,no
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,opus,A,no extra tool,0.4592,,yes,
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,opus,B,lsp-nav,0.4012,0.874,yes,yes
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,opus,C,Serena,0.6553,1.427,yes,yes
+TypeScript,backstage,large,z3-backstage,Who depends on the gaps in getEntitiesByRefs?,relations,hard,opus,D,LSP tool of Claude Code,0.5547,1.208,yes,yes
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,opus,A,no extra tool,3.9834,,yes,
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,opus,B,lsp-nav,3.9107,0.982,yes,no
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,opus,C,Serena,5.5464,1.392,yes,no
+Rust,lapce,medium,z5-lapce,Escape in the palette always throws me into the editor,cause of a bug,medium,opus,D,LSP tool of Claude Code,4.4511,1.117,yes,no
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,opus,A,no extra tool,0.4015,,yes,
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,opus,B,lsp-nav,0.5087,1.267,yes,no
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,opus,C,Serena,0.4895,1.219,yes,no
+Python,mealie,medium,z6-mealie,What would it take to change our default port?,blind spots,medium,opus,D,LSP tool of Claude Code,0.4965,1.237,yes,no

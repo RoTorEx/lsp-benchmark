@@ -1,0 +1,895 @@
+{
+ "round": 1,
+ "closed": [
+  "TypeScript",
+  "Rust",
+  "Swift",
+  "Python"
+ ],
+ "faults": [],
+ "models": {
+  "sonnet": {
+   "tickets": {
+    "z3-backstage": {
+     "usd": {
+      "A": 0.1809286,
+      "B": 0.2160879,
+      "C": 0.2572398,
+      "D": 0.1874019
+     },
+     "againstNoTool": {
+      "B": 1.1943269333869826,
+      "C": 1.4217752196170204,
+      "D": 1.0357782020089694
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z3-vscode": {
+     "usd": {
+      "A": 0.2363461,
+      "B": 0.15679740000000003,
+      "C": 0.25966639999999996,
+      "D": 0.2034564
+     },
+     "againstNoTool": {
+      "B": 0.6634228362558131,
+      "C": 1.0986701282568232,
+      "D": 0.8608409446993203
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z5-ghostfolio": {
+     "usd": {
+      "A": 0.31463840000000004,
+      "B": 0.2613751,
+      "C": 0.318424,
+      "D": 0.3080031
+     },
+     "againstNoTool": {
+      "B": 0.8307158312526379,
+      "C": 1.0120315892783587,
+      "D": 0.9789113471210124
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z4-bottom": {
+     "usd": {
+      "A": 0.1160599,
+      "B": 0.077768,
+      "C": 0.1262344,
+      "D": 0.1063788
+     },
+     "againstNoTool": {
+      "B": 0.6700677839632811,
+      "C": 1.0876659380199363,
+      "D": 0.9165853149968249
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z5-lapce": {
+     "usd": {
+      "A": 2.0106013000000003,
+      "B": 1.9710284,
+      "C": 2.0100898,
+      "D": 2.2129116000000004
+     },
+     "againstNoTool": {
+      "B": 0.9803178780397683,
+      "C": 0.999745598493346,
+      "D": 1.1006217891135355
+     },
+     "fullyCorrect": {
+      "A": false,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z6-bottom": {
+     "usd": {
+      "A": 0.309034,
+      "B": 0.3070026,
+      "C": 0.2612954,
+      "D": 0.23918409999999998
+     },
+     "againstNoTool": {
+      "B": 0.9934266132529108,
+      "C": 0.8455231463204697,
+      "D": 0.7739734139285644
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z1-aerospace": {
+     "usd": {
+      "A": 0.0656184,
+      "B": 0.06960809999999999,
+      "C": 0.1171759,
+      "D": 0.0952694
+     },
+     "againstNoTool": {
+      "B": 1.0608015434695146,
+      "C": 1.7857171159308975,
+      "D": 1.4518702071370229
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z1-picard": {
+     "usd": {
+      "A": 0.07422390000000001,
+      "B": 0.074391,
+      "C": 0.1387757,
+      "D": 0.080068
+     },
+     "againstNoTool": {
+      "B": 1.0022512964153054,
+      "C": 1.8696902210743438,
+      "D": 1.0787360944385838
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z2-picard": {
+     "usd": {
+      "A": 0.0640511,
+      "B": 0.0859355,
+      "C": 0.09999919999999998,
+      "D": 0.102737
+     },
+     "againstNoTool": {
+      "B": 1.3416709471031723,
+      "C": 1.5612409466816337,
+      "D": 1.6039849432718563
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z6-mealie": {
+     "usd": {
+      "A": 0.1435652,
+      "B": 0.1390787,
+      "C": 0.1719064,
+      "D": 0.14384200000000003
+     },
+     "againstNoTool": {
+      "B": 0.9687493905208225,
+      "C": 1.197409957287699,
+      "D": 1.0019280438434943
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": true
+     }
+    }
+   },
+   "price": {
+    "B": {
+     "tickets": 10,
+     "leftOut": [],
+     "ratio": 0.9491734480672278,
+     "low": 0.8076179505392654,
+     "high": 1.11554013121459,
+     "outOfTime": [],
+     "outOfMemory": [],
+     "verdict": "no difference seen"
+    },
+    "C": {
+     "tickets": 10,
+     "leftOut": [],
+     "ratio": 1.2467224994034822,
+     "low": 1.030131839902115,
+     "high": 1.508852488887791,
+     "outOfTime": [],
+     "outOfMemory": [],
+     "verdict": "hurts"
+    },
+    "D": {
+     "tickets": 10,
+     "leftOut": [],
+     "ratio": 1.05544350410922,
+     "low": 0.9001536406088612,
+     "high": 1.2375231739471377,
+     "outOfTime": [],
+     "outOfMemory": [],
+     "verdict": "no difference seen"
+    }
+   },
+   "fullyCorrect": {
+    "A": {
+     "right": 9,
+     "of": 10
+    },
+    "B": {
+     "right": 9,
+     "of": 10,
+     "moreThanNoTool": 0,
+     "onTickets": 10,
+     "verdict": "no conclusion"
+    },
+    "C": {
+     "right": 10,
+     "of": 10,
+     "moreThanNoTool": 1,
+     "onTickets": 10,
+     "verdict": "no conclusion"
+    },
+    "D": {
+     "right": 10,
+     "of": 10,
+     "moreThanNoTool": 1,
+     "onTickets": 10,
+     "verdict": "no conclusion"
+    }
+   },
+   "usedTool": {
+    "B": {
+     "yes": [
+      "z3-backstage",
+      "z3-vscode",
+      "z5-ghostfolio",
+      "z4-bottom",
+      "z5-lapce",
+      "z1-aerospace",
+      "z1-picard",
+      "z2-picard"
+     ],
+     "no": [
+      "z6-bottom",
+      "z6-mealie"
+     ]
+    },
+    "C": {
+     "yes": [
+      "z3-backstage",
+      "z3-vscode",
+      "z5-ghostfolio",
+      "z4-bottom",
+      "z5-lapce",
+      "z1-aerospace",
+      "z1-picard",
+      "z2-picard",
+      "z6-mealie"
+     ],
+     "no": [
+      "z6-bottom"
+     ]
+    },
+    "D": {
+     "yes": [
+      "z3-vscode",
+      "z5-ghostfolio",
+      "z4-bottom",
+      "z1-aerospace",
+      "z1-picard",
+      "z2-picard"
+     ],
+     "no": [
+      "z3-backstage",
+      "z5-lapce",
+      "z6-bottom",
+      "z6-mealie"
+     ]
+    }
+   },
+   "observations": {
+    "zone 1": {
+     "B": {
+      "tickets": 2,
+      "ratio": 1.031110916527256
+     },
+     "C": {
+      "tickets": 2,
+      "ratio": 1.8272213410698441
+     },
+     "D": {
+      "tickets": 2,
+      "ratio": 1.251473050800028
+     },
+     "fullyCorrect": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2
+     },
+     "of": 2
+    },
+    "zone 2": {
+     "B": {
+      "tickets": 1,
+      "ratio": 1.3416709471031723
+     },
+     "C": {
+      "tickets": 1,
+      "ratio": 1.5612409466816337
+     },
+     "D": {
+      "tickets": 1,
+      "ratio": 1.6039849432718563
+     },
+     "fullyCorrect": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1
+     },
+     "of": 1
+    },
+    "zone 3": {
+     "B": {
+      "tickets": 2,
+      "ratio": 0.8901369341647944
+     },
+     "C": {
+      "tickets": 2,
+      "ratio": 1.2498247728737837
+     },
+     "D": {
+      "tickets": 2,
+      "ratio": 0.9442670628145221
+     },
+     "fullyCorrect": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2
+     },
+     "of": 2
+    },
+    "zone 4": {
+     "B": {
+      "tickets": 1,
+      "ratio": 0.6700677839632811
+     },
+     "C": {
+      "tickets": 1,
+      "ratio": 1.0876659380199363
+     },
+     "D": {
+      "tickets": 1,
+      "ratio": 0.9165853149968249
+     },
+     "fullyCorrect": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1
+     },
+     "of": 1
+    },
+    "zone 5": {
+     "B": {
+      "tickets": 2,
+      "ratio": 0.9024220636418573
+     },
+     "C": {
+      "tickets": 2,
+      "ratio": 1.0058698359714664
+     },
+     "D": {
+      "tickets": 2,
+      "ratio": 1.0379841801549143
+     },
+     "fullyCorrect": {
+      "A": 1,
+      "B": 2,
+      "C": 2,
+      "D": 2
+     },
+     "of": 2
+    },
+    "zone 6": {
+     "B": {
+      "tickets": 2,
+      "ratio": 0.9810104108091423
+     },
+     "C": {
+      "tickets": 2,
+      "ratio": 1.0061996991260505
+     },
+     "D": {
+      "tickets": 2,
+      "ratio": 0.8806052853601991
+     },
+     "fullyCorrect": {
+      "A": 2,
+      "B": 1,
+      "C": 2,
+      "D": 2
+     },
+     "of": 2
+    },
+    "language Python": {
+     "B": {
+      "tickets": 3,
+      "ratio": 1.0921392822730378
+     },
+     "C": {
+      "tickets": 3,
+      "ratio": 1.5176122318841323
+     },
+     "D": {
+      "tickets": 3,
+      "ratio": 1.2012977862555105
+     },
+     "fullyCorrect": {
+      "A": 3,
+      "B": 2,
+      "C": 3,
+      "D": 3
+     },
+     "of": 3
+    },
+    "language Rust": {
+     "B": {
+      "tickets": 3,
+      "ratio": 0.8673754991747411
+     },
+     "C": {
+      "tickets": 3,
+      "ratio": 0.9723818485899809
+     },
+     "D": {
+      "tickets": 3,
+      "ratio": 0.9208290561616709
+     },
+     "fullyCorrect": {
+      "A": 2,
+      "B": 3,
+      "C": 3,
+      "D": 3
+     },
+     "of": 3
+    },
+    "language Swift": {
+     "B": {
+      "tickets": 1,
+      "ratio": 1.0608015434695146
+     },
+     "C": {
+      "tickets": 1,
+      "ratio": 1.7857171159308975
+     },
+     "D": {
+      "tickets": 1,
+      "ratio": 1.4518702071370229
+     },
+     "fullyCorrect": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1
+     },
+     "of": 1
+    },
+    "language TypeScript": {
+     "B": {
+      "tickets": 3,
+      "ratio": 0.8698720499400825
+     },
+     "C": {
+      "tickets": 3,
+      "ratio": 1.1649235954371766
+     },
+     "D": {
+      "tickets": 3,
+      "ratio": 0.9556767380379736
+     },
+     "fullyCorrect": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3
+     },
+     "of": 3
+    },
+    "level easy": {
+     "B": {
+      "tickets": 5,
+      "ratio": 0.9549169496253694
+     },
+     "C": {
+      "tickets": 5,
+      "ratio": 1.4182355571256215
+     },
+     "D": {
+      "tickets": 5,
+      "ratio": 1.1764999410532102
+     },
+     "fullyCorrect": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+     },
+     "of": 5
+    },
+    "level hard": {
+     "B": {
+      "tickets": 2,
+      "ratio": 1.0892548648279543
+     },
+     "C": {
+      "tickets": 2,
+      "ratio": 1.096423210740752
+     },
+     "D": {
+      "tickets": 2,
+      "ratio": 0.8953573538435211
+     },
+     "fullyCorrect": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2
+     },
+     "of": 2
+    },
+    "level medium": {
+     "B": {
+      "tickets": 3,
+      "ratio": 0.8572804646036719
+     },
+     "C": {
+      "tickets": 3,
+      "ratio": 1.0956366740827255
+     },
+     "D": {
+      "tickets": 3,
+      "ratio": 0.9828015923516109
+     },
+     "fullyCorrect": {
+      "A": 2,
+      "B": 2,
+      "C": 3,
+      "D": 3
+     },
+     "of": 3
+    }
+   }
+  },
+  "haiku": {
+   "tickets": {
+    "z3-backstage": {
+     "usd": {
+      "A": 0.01232935,
+      "B": 0.013140320000000002,
+      "C": 0.023434410000000003,
+      "D": 0.01411705
+     },
+     "againstNoTool": {
+      "B": 1.0657755680550882,
+      "C": 1.9007011724056826,
+      "D": 1.144995478269333
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z5-lapce": {
+     "usd": {
+      "A": 0.6481226099999999,
+      "B": 1.0991762299999999,
+      "C": 1.3424745700000003,
+      "D": 0.52906351
+     },
+     "againstNoTool": {
+      "B": 1.6959387206072012,
+      "C": 2.0713280933062963,
+      "D": 0.8163015791101625
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false
+     }
+    },
+    "z6-mealie": {
+     "usd": {
+      "A": 0.01446949,
+      "B": 0.011991890000000002,
+      "C": 0.013551120000000002,
+      "D": 0.012568250000000001
+     },
+     "againstNoTool": {
+      "B": 0.8287707445113823,
+      "C": 0.9365305895370191,
+      "D": 0.8686035236901923
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    }
+   },
+   "price": {
+    "B": {
+     "tickets": 3,
+     "leftOut": [],
+     "ratio": 1.1442039500811632,
+     "low": 0.4640814442982759,
+     "high": 2.8210623274562163,
+     "outOfTime": [],
+     "outOfMemory": []
+    },
+    "C": {
+     "tickets": 3,
+     "leftOut": [],
+     "ratio": 1.5448805368336118,
+     "low": 0.5235536207930014,
+     "high": 4.558570083943563,
+     "outOfTime": [],
+     "outOfMemory": []
+    },
+    "D": {
+     "tickets": 3,
+     "leftOut": [],
+     "ratio": 0.93287903198265,
+     "low": 0.5963407101648016,
+     "high": 1.459339054803729,
+     "outOfTime": [],
+     "outOfMemory": []
+    }
+   },
+   "fullyCorrect": {
+    "A": {
+     "right": 3,
+     "of": 3
+    },
+    "B": {
+     "right": 2,
+     "of": 3,
+     "moreThanNoTool": -1,
+     "onTickets": 3
+    },
+    "C": {
+     "right": 2,
+     "of": 3,
+     "moreThanNoTool": -1,
+     "onTickets": 3
+    },
+    "D": {
+     "right": 2,
+     "of": 3,
+     "moreThanNoTool": -1,
+     "onTickets": 3
+    }
+   },
+   "usedTool": {
+    "B": {
+     "yes": [
+      "z3-backstage"
+     ],
+     "no": [
+      "z5-lapce",
+      "z6-mealie"
+     ]
+    },
+    "C": {
+     "yes": [
+      "z3-backstage"
+     ],
+     "no": [
+      "z5-lapce",
+      "z6-mealie"
+     ]
+    },
+    "D": {
+     "yes": [],
+     "no": [
+      "z3-backstage",
+      "z5-lapce",
+      "z6-mealie"
+     ]
+    }
+   }
+  },
+  "opus": {
+   "tickets": {
+    "z3-backstage": {
+     "usd": {
+      "A": 0.4591864,
+      "B": 0.4012458,
+      "C": 0.6552671999999999,
+      "D": 0.5547342000000001
+     },
+     "againstNoTool": {
+      "B": 0.8738189981236378,
+      "C": 1.4270178733516496,
+      "D": 1.2080806400189554
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z5-lapce": {
+     "usd": {
+      "A": 3.9833994000000006,
+      "B": 3.9106760000000005,
+      "C": 5.546396000000001,
+      "D": 4.4511036
+     },
+     "againstNoTool": {
+      "B": 0.9817433822980443,
+      "C": 1.3923775757961907,
+      "D": 1.1174133329437161
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    },
+    "z6-mealie": {
+     "usd": {
+      "A": 0.4014852,
+      "B": 0.508729,
+      "C": 0.48952260000000003,
+      "D": 0.4965212
+     },
+     "againstNoTool": {
+      "B": 1.2671176920095686,
+      "C": 1.2192793159000632,
+      "D": 1.2367110917164568
+     },
+     "fullyCorrect": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+     }
+    }
+   },
+   "price": {
+    "B": {
+     "tickets": 3,
+     "leftOut": [],
+     "ratio": 1.0282028578507756,
+     "low": 0.6412279736682295,
+     "high": 1.6487133442489155,
+     "outOfTime": [],
+     "outOfMemory": []
+    },
+    "C": {
+     "tickets": 3,
+     "leftOut": [],
+     "ratio": 1.3430634996848076,
+     "low": 1.0883982292935093,
+     "high": 1.657315783540443,
+     "outOfTime": [],
+     "outOfMemory": []
+    },
+    "D": {
+     "tickets": 3,
+     "leftOut": [],
+     "ratio": 1.1862949360221815,
+     "low": 1.0396648869767888,
+     "high": 1.353605082618598,
+     "outOfTime": [],
+     "outOfMemory": []
+    }
+   },
+   "fullyCorrect": {
+    "A": {
+     "right": 3,
+     "of": 3
+    },
+    "B": {
+     "right": 3,
+     "of": 3,
+     "moreThanNoTool": 0,
+     "onTickets": 3
+    },
+    "C": {
+     "right": 3,
+     "of": 3,
+     "moreThanNoTool": 0,
+     "onTickets": 3
+    },
+    "D": {
+     "right": 3,
+     "of": 3,
+     "moreThanNoTool": 0,
+     "onTickets": 3
+    }
+   },
+   "usedTool": {
+    "B": {
+     "yes": [
+      "z3-backstage"
+     ],
+     "no": [
+      "z5-lapce",
+      "z6-mealie"
+     ]
+    },
+    "C": {
+     "yes": [
+      "z3-backstage"
+     ],
+     "no": [
+      "z5-lapce",
+      "z6-mealie"
+     ]
+    },
+    "D": {
+     "yes": [
+      "z3-backstage"
+     ],
+     "no": [
+      "z5-lapce",
+      "z6-mealie"
+     ]
+    }
+   }
+  }
+ },
+ "asRight": {
+  "ddadef": {
+   "run": "sonnet/round-1/z5-lapce/C.1",
+   "byTheKey": false
+  },
+  "f4980e": {
+   "run": "haiku/round-1/z5-lapce/A.1",
+   "byTheKey": false
+  }
+ },
+ "runs": {
+  "sonnet": 40,
+  "haiku": 12,
+  "opus": 12
+ },
+ "notClosed": [],
+ "without": [
+  "z2-aerospace",
+  "z4-aerospace"
+ ]
+}

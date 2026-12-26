@@ -1,0 +1,131 @@
+{
+ "actual": [
+  [
+   "",
+   "prevMonth",
+   "packages/loot-core/src/shared/months.ts"
+  ],
+  [
+   "Spreadsheet",
+   "getValue",
+   "packages/loot-core/src/server/spreadsheet/spreadsheet.ts"
+  ],
+  [
+   "RuleIndexer",
+   "remove",
+   "packages/loot-core/src/server/rules/rule-indexer.ts"
+  ]
+ ],
+ "vscode": [
+  [
+   "ITextFileService",
+   "save",
+   "src/vs/workbench/services/textfile/common/textfiles.ts"
+  ],
+  [
+   "",
+   "isTemporaryWorkspace",
+   "src/vs/platform/workspace/common/workspace.ts",
+   {
+    "serena": "isTemporaryWorkspace[2]"
+   }
+  ],
+  [
+   "IFileService",
+   "resolve",
+   "src/vs/platform/files/common/files.ts",
+   {
+    "serena": "IFileService[1]/resolve[0]"
+   }
+  ]
+ ],
+ "picard": [
+  [
+   "",
+   "similarity2",
+   "picard/similarity.py"
+  ],
+  [
+   "Option",
+   "get",
+   "picard/config.py"
+  ],
+  [
+   "CoverArtProvider",
+   "queue_images",
+   "picard/coverart/providers/provider.py"
+  ]
+ ],
+ "homeassistant": [
+  [
+   "Store",
+   "async_delay_save",
+   "homeassistant/helpers/storage.py"
+  ],
+  [
+   "Debouncer",
+   "async_shutdown",
+   "homeassistant/helpers/debounce.py"
+  ],
+  [
+   "Store",
+   "async_remove",
+   "homeassistant/helpers/storage.py"
+  ]
+ ],
+ "bottom": [
+  [
+   "",
+   "natural_str_cmp",
+   "src/utils/natural_sort.rs"
+  ],
+  [
+   "DataToCell",
+   "to_cell_text",
+   "src/canvas/components/data_table/data_type.rs"
+  ],
+  [
+   "DataTable",
+   "draw",
+   "src/canvas/components/data_table/draw.rs",
+   {
+    "serena": "impl DataTable<DataType, H, S, C>/draw"
+   }
+  ]
+ ],
+ "aerospace": [
+  [
+   "CmdEnv",
+   "defaultEnv",
+   "Sources/AppBundle/command/CmdEnv.swift"
+  ],
+  [
+   "CmdIo",
+   "readStdin",
+   "Sources/AppBundle/command/CmdIo.swift"
+  ],
+  [
+   "CmdIo",
+   "err",
+   "Sources/AppBundle/command/CmdIo.swift",
+   {
+    "serena": "CmdIo[1]/err[0]",
+    "nav": "CmdIo.err(_: String)"
+   }
+  ]
+ ],
+ "backstage": [
+  [
+   "DiscoveryService",
+   "getExternalBaseUrl",
+   "packages/backend-plugin-api/src/services/definitions/DiscoveryService.ts"
+  ]
+ ],
+ "ghostfolio": [
+  [
+   "DataService",
+   "fetchInfo",
+   "libs/ui/src/lib/services/data.service.ts"
+  ]
+ ]
+}
