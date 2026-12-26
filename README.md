@@ -92,3 +92,5 @@ New runs cost money: the 261 runs of the first benchmark come to about $406 at A
 The history starts with the finished first benchmark. Commits, the branch `languages` and version 0.2.0 of `lsp-nav`, which the report mentions, belong to the private repository where it was developed. The version here is 0.1.0, for TypeScript and JavaScript only; the runs in Swift, Rust and Python, the later ones in TypeScript and the whole second benchmark used 0.2.0. Some notes of the reviewer were shortened; no number was changed.
 
 MIT licensed. The benchmarked projects are linked, not copied.
+
+Made by [Aleksey Strelkov](https://alekseystrelkov.com) at [42nd Floor](https://42nd-floor.com).
